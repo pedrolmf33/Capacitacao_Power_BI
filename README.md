@@ -88,8 +88,16 @@ Todas as medidas foram centralizadas na tabela dedicada **`_Medidas`** e validad
 ## 📊 Estrutura das Páginas do Dashboard
 
 1. **Visão Executiva:** KPIs globais, evolução mensal do faturamento com curva acumulada (YTD), ranking de faturamento por estado e Top 5 Modelos e Marcas mais vendidos.
+
+![alt text](image.png)
+
 2. **Qualidade e Vendedores:** Análise comparativa de Ticket Médio e Margem vs. Mercado por Faixa de Condição, gráfico de dispersão (Quilometragem vs. Ticket Médio), matriz hierárquica por Estado/Vendedor e Top 10 Vendedores.
+
+![alt text](image-1.png)
+
 3. **Perfil da Frota e Mapa:** Mapa coroplético de faturamento nos EUA, participação por tipo de câmbio (rosca), evolução mensal por faixa de condição (área empilhada) e distribuição por carroceria (treemap).
+
+![alt text](image-2.png)
 
 ---
 
